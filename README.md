@@ -39,13 +39,19 @@ Antigravity 會自動掃描該目錄下的所有 `SKILL.md` 文件。你無需�
 
 ## 📜 授權協議 (License)
 
-本專案採用 **MIT License** 授權。
-歡迎自由複製、修改與分享。若你使用了本庫中的內容，希望能保留原作者的貢獻標記。
+本專案採用 **MIT License** 授權。歡迎自由複製、修改與分享。
+
+## 🙏 致謝與來源 (Credits & Sources)
+
+本技能庫是集結了 AI 社群與專業框架的成果，特別感謝以下來源的智慧結晶：
+
+*   **[Claude Skills](https://github.com/anthropics/claude-skills)** (ported-from-claude-skills): 提供基礎文件處理與設計思維之核心指令。
+*   **[Vibeship Spawner Skills](https://github.com/vibeship/spawner)** (Apache 2.0): 提供進階 AI Agent 架構（如 LangGraph, RAG）之專業技能。
+*   **Open Source Community**: 包含 Vercel, Supabase, React 等官方文件與社群最佳實踐之精華。
+*   **Antigravity Custom**: 由 Antigravity AI 根據用戶需求量身打造之專屬自動化與人格蒸餾技能。
+
+若你對特定技能的原始碼感興趣，請參閱各技能目錄下 `SKILL.md` 的 YAML `source` 欄位。
 
 ---
-
-## 🙏 致謝
-
-本技能庫部分內容參考並轉錄自 Claude Skills 社群與開源 AI 指令集，感謝所有貢獻者的智慧結晶。
 
 > *Generated with ❤️ by Antigravity AI*
